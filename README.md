@@ -82,7 +82,7 @@ public/           # favicon and CV
 ## Connect with me
 
 - GitHub: [github.com/Abhishek78832](https://github.com/Abhishek78832)
-- Contact form: use the **Contact** section on the live site
+- Contact form: [portfolio-site](https://abhimaur832-portfolio.vercel.app)
 
 ---
 
