@@ -1,0 +1,17 @@
+.about-grid { display: grid; gap: 2.5rem; }
+.about-text { max-width: 40rem; }
+.about-text p { color: var(--text-soft); }
+.about-text p + p { margin-top: 1.1rem; }
+
+.facts {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: .5rem 1.5rem;
+}
+.fact { padding: 1rem 0; }
+.fact + .fact { border-top: 1px solid var(--line); }
+.fact dt { color: var(--muted); font-size: .88rem; }
+.fact dd { font-weight: 600; }
+
+@media (min-width: 900px) {
+  .about-grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 4rem; align-items: start; }
+}
