@@ -11,7 +11,7 @@
 ![SOC Analyst](https://img.shields.io/badge/SOC-Analyst_Track-00e5ff?style=for-the-badge&logoColor=white&labelColor=1a1d21)
 ![Python](https://img.shields.io/badge/Python-Security_Tools-39ff14?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1d21)
 
-**[View Live Site](https://your-site-link-here)** &nbsp;|&nbsp; **[GitHub](https://github.com/Abhishek78832)**
+**[View Live Site](https://abhimaur832-portfolio.vercel.app)** &nbsp;|&nbsp; **[GitHub](https://github.com/Abhishek78832)**
 
 </div>
 
@@ -82,7 +82,7 @@ public/           # favicon and CV
 ## Connect with me
 
 - GitHub: [github.com/Abhishek78832](https://github.com/Abhishek78832)
-- Contact form: use the **Contact** section on the live site
+- Contact form: [abhimaur832-portfolio](https://abhimaur832-portfolio.vercel.app)
 
 ---
 
