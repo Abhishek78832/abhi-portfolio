@@ -1,0 +1,119 @@
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex; align-items: center;
+  padding: calc(var(--nav-h) + 3rem) 0 4rem;
+  overflow: hidden;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 65% 45%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 60% at 65% 45%, #000 20%, transparent 75%);
+}
+
+.hero-grid {
+  position: relative;
+  display: grid; gap: 3rem; align-items: center;
+}
+
+.hero-role { color: var(--accent-text); font-weight: 600; margin-bottom: 1rem; }
+
+.hero h1 {
+  font-size: clamp(1.3rem, 2.6vw, 1.75rem);
+  font-weight: 500; line-height: 1.4;
+  color: var(--text-soft);
+}
+.hero-name {
+  display: block; margin-bottom: .6rem;
+  font-size: clamp(2.6rem, 7vw, 4.2rem);
+  font-weight: 800; letter-spacing: -.035em; line-height: 1.02;
+  color: var(--text);
+}
+
+.hero-intro { margin-top: 1.4rem; max-width: 34rem; color: var(--muted); }
+
+.hero-focus { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+.hero-focus li {
+  padding: .25rem .8rem; border-radius: 999px; font-size: .88rem;
+  border: 1px solid var(--line); color: var(--text-soft); background: rgba(255,255,255,.02);
+}
+
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-top: 2rem; }
+
+/* one orchestrated entrance on load */
+.hero-copy > * { animation: heroIn .7s cubic-bezier(.2,.7,.2,1) backwards; }
+.hero-copy > :nth-child(2) { animation-delay: .08s; }
+.hero-copy > :nth-child(3) { animation-delay: .16s; }
+.hero-copy > :nth-child(4) { animation-delay: .24s; }
+.hero-copy > :nth-child(5) { animation-delay: .32s; }
+.hero-visual { animation: heroIn .9s .25s cubic-bezier(.2,.7,.2,1) backwards; }
+@keyframes heroIn { from { opacity: 0; transform: translateY(18px); } }
+
+@media (min-width: 960px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 3.5rem; }
+}
+
+/* ---------- capture window ---------- */
+.capture {
+  background: #0a0e17;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-family: var(--font-mono); font-size: .78rem; line-height: 1.4;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
+}
+.capture-bar {
+  display: flex; align-items: center; gap: .75rem;
+  padding: .7rem 1rem; border-bottom: 1px solid var(--line); background: #0e1422;
+}
+.capture-dots { display: flex; gap: .35rem; }
+.capture-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+.capture-title { color: var(--muted); }
+.capture-live { margin-left: auto; display: inline-flex; align-items: center; gap: .45rem; color: var(--teal); }
+.pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); animation: pulse 1.8s infinite; }
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(95, 211, 176, .55); }
+  70% { box-shadow: 0 0 0 8px rgba(95, 211, 176, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(95, 211, 176, 0); }
+}
+
+.capture-table { padding: .4rem 0; min-height: calc(9 * 2.05rem); }
+.capture-row {
+  display: grid; align-items: center;
+  grid-template-columns: 3.6rem minmax(0, 1fr) minmax(0, 1fr) 2.9rem minmax(0, 1.25fr);
+  gap: .6rem; padding: .32rem 1rem;
+  border-left: 3px solid transparent;
+  white-space: nowrap;
+}
+.capture-row > span { overflow: hidden; text-overflow: ellipsis; }
+.capture-row:last-child:not(.capture-head) { animation: rowIn .45s ease-out; }
+@keyframes rowIn { from { opacity: 0; transform: translateY(8px); } }
+.capture-head { color: var(--muted); border-bottom: 1px solid var(--line); margin-bottom: .25rem; padding-block: .4rem; }
+.capture-row:not(.capture-head) { color: var(--text-soft); }
+.c-time { color: var(--muted); }
+
+.proto-tcp .c-proto { color: #8ab4ff; }
+.proto-udp .c-proto { color: var(--teal); }
+.proto-dns .c-proto { color: var(--amber); }
+.proto-tls .c-proto { color: #c4a1ff; }
+.proto-arp .c-proto { color: #ff9bd0; }
+.proto-icmp .c-proto { color: #e6dc8f; }
+
+.capture-row.is-flagged { background: rgba(255, 179, 71, .1); border-left-color: var(--amber); color: var(--amber); }
+.capture-row.is-flagged .c-proto, .capture-row.is-flagged .c-time { color: var(--amber); }
+
+.capture-foot {
+  display: flex; justify-content: space-between;
+  padding: .65rem 1rem; border-top: 1px solid var(--line); color: var(--muted); background: #0e1422;
+}
+.foot-flag { color: var(--amber); }
+
+@media (max-width: 640px) {
+  .capture { font-size: .72rem; }
+  .capture-row { grid-template-columns: minmax(0, 1fr) 2.6rem minmax(0, 1fr); }
+  .c-time, .c-dst { display: none; }
+}

@@ -1,0 +1,19 @@
+.cert-grid { display: grid; gap: 1.25rem; }
+.cert-card {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.4rem 1.5rem; transition: border-color .25s, transform .25s;
+}
+.cert-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+.cert-card h3 { font-size: 1.05rem; font-weight: 800; line-height: 1.4; }
+.cert-card p { color: var(--muted); font-size: .93rem; margin-top: .2rem; }
+
+.status {
+  flex: none; padding: .2rem .7rem; border-radius: 999px; font-size: .8rem; font-weight: 600; border: 1px solid;
+}
+.status-completed { color: var(--teal); border-color: rgba(95, 211, 176, .4); background: rgba(95, 211, 176, .08); }
+.status-in-progress { color: var(--amber); border-color: rgba(255, 179, 71, .4); background: rgba(255, 179, 71, .08); }
+.status-planned { color: var(--accent-text); border-color: rgba(169, 158, 255, .4); background: rgba(169, 158, 255, .08); }
+
+@media (min-width: 800px) { .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .cert-card { flex-direction: column; } }

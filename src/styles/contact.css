@@ -1,0 +1,41 @@
+.contact-grid { display: grid; gap: 2.5rem; }
+
+.contact-email {
+  display: inline-flex; align-items: center; gap: .7rem;
+  font-size: clamp(1.05rem, 3vw, 1.35rem); font-weight: 800; word-break: break-all;
+  color: var(--text); transition: color .2s;
+}
+.contact-email:hover { color: var(--accent-text); }
+.contact-email svg { color: var(--amber); flex: none; }
+
+.social-list { margin-top: 1.75rem; display: grid; gap: .75rem; }
+.social-list a {
+  display: flex; align-items: center; gap: 1rem;
+  padding: .9rem 1.1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--panel);
+  transition: border-color .2s, transform .2s;
+}
+.social-list a:hover { border-color: var(--accent); transform: translateX(4px); }
+.social-list svg { color: var(--accent-text); flex: none; }
+.social-list strong { display: block; font-weight: 600; line-height: 1.3; }
+.social-list small { color: var(--muted); font-size: .88rem; word-break: break-all; }
+
+.contact-form {
+  display: grid; gap: 1.1rem;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.75rem;
+}
+.contact-form label { display: grid; gap: .4rem; font-weight: 600; font-size: .95rem; }
+.contact-form input, .contact-form textarea {
+  width: 100%; padding: .75rem .9rem; border-radius: 10px;
+  background: var(--bg); border: 1px solid var(--line);
+  font-weight: 400; resize: vertical; transition: border-color .2s;
+}
+.contact-form input:hover, .contact-form textarea:hover { border-color: #3a4766; }
+.contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--accent-text); box-shadow: 0 0 0 3px rgba(111, 95, 245, .3); }
+.contact-form [aria-invalid='true'] { border-color: var(--danger); }
+.field-error { color: var(--danger); font-size: .88rem; font-weight: 500; }
+.contact-form .btn { justify-self: start; }
+.form-note { color: var(--muted); font-size: .9rem; }
+
+@media (min-width: 900px) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 4rem; align-items: start; }
+}

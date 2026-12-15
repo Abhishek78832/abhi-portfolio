@@ -1,0 +1,13 @@
+.timeline { position: relative; display: grid; gap: 2rem; padding-left: 2rem; max-width: 46rem; }
+.timeline::before {
+  content: ''; position: absolute; left: 6px; top: .5rem; bottom: .5rem; width: 2px; background: var(--line);
+}
+.timeline-item { position: relative; }
+.timeline-item::before {
+  content: ''; position: absolute; left: calc(-2rem + 1px); top: .45rem;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--bg-alt); border: 2px solid var(--accent-text);
+}
+.timeline-period { color: var(--amber); font-weight: 600; font-size: .92rem; }
+.timeline-item h3 { font-size: 1.2rem; font-weight: 800; line-height: 1.35; margin-top: .15rem; }
+.timeline-place { color: var(--accent-text); font-weight: 600; margin-bottom: .4rem; }
