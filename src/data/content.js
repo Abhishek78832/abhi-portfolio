@@ -81,7 +81,7 @@ export const projects = [
       'BPF filters for protocol, host and port',
       'Live charts: protocol mix, top talkers, packets per second',
     ],
-    github: 'https://github.com/Abhishek78832/network-sniffer', // check this repo name
+    github: 'https://github.com/Abhishek78832/network_sniffer', // check this repo name
   },
 ]
 
