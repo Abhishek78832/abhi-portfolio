@@ -6,10 +6,10 @@
 
 *Network security. Ethical hacking. Building towards a SOC career.*
 
-![React](https://img.shields.io/badge/React-18-00e5ff?style=for-the-badge&logo=react&logoColor=white&labelColor=1a1d21)
-![Vite](https://img.shields.io/badge/Vite-Build-39ff14?style=for-the-badge&logo=vite&logoColor=white&labelColor=1a1d21)
-![CSS](https://img.shields.io/badge/Plain_CSS-No_Framework-00e5ff?style=for-the-badge&logo=css3&logoColor=white&labelColor=1a1d21)
-![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-39ff14?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1d21)
+![Network Security](https://img.shields.io/badge/Network-Security-00e5ff?style=for-the-badge&logo=cisco&logoColor=white&labelColor=1a1d21)
+![Ethical Hacking](https://img.shields.io/badge/Ethical-Hacking-39ff14?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=1a1d21)
+![SOC Analyst](https://img.shields.io/badge/SOC-Analyst_Track-00e5ff?style=for-the-badge&logoColor=white&labelColor=1a1d21)
+![Python](https://img.shields.io/badge/Python-Security_Tools-39ff14?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1d21)
 
 **[View Live Site](https://your-site-link-here)** &nbsp;|&nbsp; **[GitHub](https://github.com/Abhishek78832)**
 
@@ -35,13 +35,7 @@ The site shows who I am, what I'm learning and what I've built, in a dark charco
 | **Certifications** | Courses and training |
 | **Contact** | Working contact form and social links |
 
-## Built with
-
-- **React** for the UI components
-- **Vite** for fast development and production builds
-- **Plain CSS** with no UI framework, so every style is hand-written
-- **Web3Forms** so the contact form sends messages straight to my inbox, with no backend needed
-- **Vercel** for hosting, with automatic deploys on every push
+*Built with React and Vite.*
 
 ## Run it locally
 
