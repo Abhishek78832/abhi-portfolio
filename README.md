@@ -1,7 +1,41 @@
-<<<<<<< HEAD
-# Abhishek Maury - Portfolio
+<div align="center">
 
-A responsive, dark-themed portfolio built with React and Vite (plain CSS, no UI framework).
+# Abhishek Maurya
+
+### Cybersecurity Portfolio
+
+*Network security. Ethical hacking. Building towards a SOC career.*
+
+![Network Security](https://img.shields.io/badge/Network-Security-00e5ff?style=for-the-badge&logo=cisco&logoColor=white&labelColor=1a1d21)
+![Ethical Hacking](https://img.shields.io/badge/Ethical-Hacking-39ff14?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=1a1d21)
+![SOC Analyst](https://img.shields.io/badge/SOC-Analyst_Track-00e5ff?style=for-the-badge&logoColor=white&labelColor=1a1d21)
+![Python](https://img.shields.io/badge/Python-Security_Tools-39ff14?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1d21)
+
+**[View Live Site](https://your-site-link-here)** &nbsp;|&nbsp; **[GitHub](https://github.com/Abhishek78832)**
+
+</div>
+
+---
+
+## About this project
+
+This is my personal portfolio website. I'm a Computer Engineering student (B.E., ARMIET, Mumbai University, 2027) training in ethical hacking and building my skills in network security. I'm aiming for an entry-level role in a SOC or network security team.
+
+The site shows who I am, what I'm learning and what I've built, in a dark charcoal theme with neon green and cyan accents.
+
+## Sections
+
+| Section | What it covers |
+|---|---|
+| **Home** | Introduction and tagline |
+| **About** | Background and career goals |
+| **Skills** | Cybersecurity and technical skills |
+| **Projects** | Hands-on security projects, including a Python network sniffer |
+| **Education** | Academic background |
+| **Certifications** | Courses and training |
+| **Contact** | Working contact form and social links |
+
+*Built with React and Vite.*
 
 ## Run it locally
 
@@ -16,36 +50,44 @@ Other commands:
 
 ```bash
 npm run build      # production build into dist/
-npm run preview    # serve the production build locally
+npm run preview    # serve the production build locally (run build first)
 ```
 
-## Change your details
+## Contact form setup
 
-Everything personal is in **`src/data/content.js`**: name, intro, about text, skills,
-projects, education, certifications, email and social links.
-Items marked `PLACEHOLDER` there must be replaced with your real information.
+The contact form uses [Web3Forms](https://web3forms.com). To make it work on your own copy:
 
-- CV button: replace `public/Abhishek_Maury_CV.pdf` with your own file (keep the name).
-- Colors and fonts: the variables at the top of `src/styles/global.css`.
+1. Get a free access key at web3forms.com.
+2. Create a `.env` file in the project root:
+   ```
+   VITE_WEB3FORMS_KEY=your_access_key_here
+   ```
+3. Restart the dev server. When deploying, add the same variable in your host's environment settings.
 
-## Structure
+## Customising the content
+
+Everything personal lives in `src/data/content.js`: name, intro, about text, skills, projects, education, certifications, email and social links. Edit that file and the whole site updates.
+
+## Project structure
 
 ```
-index.html
-public/                  favicon and CV
 src/
-  main.jsx, App.jsx
-  data/content.js        all text content
-  hooks/                 useActiveSection, useScrolled
-  components/            Navbar, Hero, PacketStream, About, Skills, Projects,
-                         Education, Certifications, Contact, Footer, BackToTop, Reveal
-  styles/                global.css + one CSS file per section
+├── components/   # Hero, About, Skills, Projects, Contact, etc.
+├── data/         # content.js: all site text and links
+├── hooks/        # scroll and active-section hooks
+└── styles/       # one CSS file per section
+public/           # favicon and CV
 ```
 
-## Deploy
+## Connect with me
 
-Run `npm run build` and upload the `dist/` folder to Netlify, Vercel, GitHub Pages or any static host.
-=======
-# portfolio
-Personal portfolio of an aspiring SOC and network security analyst. Showcasing ethical hacking, Python security tools and cybersecurity training.
->>>>>>> b11b2121acddc12fd0600e90a4b7e5c8999ea3f4
+- GitHub: [github.com/Abhishek78832](https://github.com/Abhishek78832)
+- Contact form: use the **Contact** section on the live site
+
+---
+
+<div align="center">
+
+*Open to entry-level cybersecurity opportunities, including remote roles.*
+
+</div>
