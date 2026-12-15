@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Abhishek Maury - Portfolio
 
 A responsive, dark-themed portfolio built with React and Vite (plain CSS, no UI framework).
@@ -44,3 +45,7 @@ src/
 ## Deploy
 
 Run `npm run build` and upload the `dist/` folder to Netlify, Vercel, GitHub Pages or any static host.
+=======
+# portfolio
+Personal portfolio of an aspiring SOC and network security analyst. Showcasing ethical hacking, Python security tools and cybersecurity training.
+>>>>>>> b11b2121acddc12fd0600e90a4b7e5c8999ea3f4
