@@ -1,8 +1,10 @@
 import { useState } from 'react'
-import { Menu, X } from 'lucide-react'
+import { Menu, X, Eye, Download } from 'lucide-react'
 import { nav, profile } from '../data/content'
 import useScrolled from '../hooks/useScrolled'
 import '../styles/navbar.css'
+
+const RESUME_URL = '/resume.pdf'
 
 export default function Navbar({ active }) {
   const [open, setOpen] = useState(false)
@@ -43,8 +45,31 @@ export default function Navbar({ active }) {
               </li>
             ))}
           </ul>
+
+          <div className="nav-resume">
+            <a
+              href={RESUME_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="resume-btn resume-btn--view"
+              onClick={close}
+            >
+              <Eye size={16} aria-hidden="true" />
+              <span>View</span>
+            </a>
+            <a
+              href={RESUME_URL}
+              download="Abhishek_Maurya_Resume.pdf"
+              className="resume-btn resume-btn--download"
+              onClick={close}
+            >
+              <Download size={16} aria-hidden="true" />
+              <span>Resume</span>
+            </a>
+          </div>
         </nav>
       </div>
     </header>
   )
 }
+

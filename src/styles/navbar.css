@@ -63,3 +63,50 @@
   .nav-links li a:hover::after, .nav-links li a.is-active::after { transform: scaleX(1); }
   .nav-cta { align-self: auto; padding: .6rem 1.1rem; }
 }
+
+.nav-resume {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 16px;
+}
+
+.resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.resume-btn:hover {
+  transform: translateY(-2px);
+}
+
+.resume-btn--view {
+  color: inherit;
+  border: 1px solid currentColor;
+  background: transparent;
+}
+
+.resume-btn--download {
+  color: #fff;
+  background: #3b82f6;
+  border: 1px solid #3b82f6;
+}
+
+.resume-btn--download:hover {
+  background: #2563eb;
+}
+
+@media (max-width: 768px) {
+  .nav-resume {
+    margin: 12px 0 0;
+    flex-wrap: wrap;
+  }
+}
