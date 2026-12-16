@@ -1,11 +1,18 @@
 import { useState } from 'react'
+<<<<<<< HEAD
 import { Menu, X, Eye, Download } from 'lucide-react'
+=======
+import { Menu, X } from 'lucide-react'
+>>>>>>> c55cbd87437bfb3075658b97221a8780ee2d5a75
 import { nav, profile } from '../data/content'
 import useScrolled from '../hooks/useScrolled'
 import '../styles/navbar.css'
 
+<<<<<<< HEAD
 const RESUME_URL = '/resume.pdf'
 
+=======
+>>>>>>> c55cbd87437bfb3075658b97221a8780ee2d5a75
 export default function Navbar({ active }) {
   const [open, setOpen] = useState(false)
   const scrolled = useScrolled(20)
@@ -45,6 +52,7 @@ export default function Navbar({ active }) {
               </li>
             ))}
           </ul>
+<<<<<<< HEAD
 
           <div className="nav-resume">
             <a
@@ -67,9 +75,15 @@ export default function Navbar({ active }) {
               <span>Resume</span>
             </a>
           </div>
+=======
+>>>>>>> c55cbd87437bfb3075658b97221a8780ee2d5a75
         </nav>
       </div>
     </header>
   )
+<<<<<<< HEAD
 }
 
+=======
+}
+>>>>>>> c55cbd87437bfb3075658b97221a8780ee2d5a75

@@ -63,6 +63,7 @@
   .nav-links li a:hover::after, .nav-links li a.is-active::after { transform: scaleX(1); }
   .nav-cta { align-self: auto; padding: .6rem 1.1rem; }
 }
+<<<<<<< HEAD
 
 .nav-resume {
   display: flex;
@@ -110,3 +111,5 @@
     flex-wrap: wrap;
   }
 }
+=======
+>>>>>>> c55cbd87437bfb3075658b97221a8780ee2d5a75
