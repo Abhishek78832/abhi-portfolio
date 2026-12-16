@@ -1,18 +1,12 @@
+
 import { useState } from 'react'
-<<<<<<< HEAD
 import { Menu, X, Eye, Download } from 'lucide-react'
-=======
-import { Menu, X } from 'lucide-react'
->>>>>>> c55cbd87437bfb3075658b97221a8780ee2d5a75
 import { nav, profile } from '../data/content'
 import useScrolled from '../hooks/useScrolled'
 import '../styles/navbar.css'
 
-<<<<<<< HEAD
 const RESUME_URL = '/resume.pdf'
 
-=======
->>>>>>> c55cbd87437bfb3075658b97221a8780ee2d5a75
 export default function Navbar({ active }) {
   const [open, setOpen] = useState(false)
   const scrolled = useScrolled(20)
@@ -21,7 +15,12 @@ export default function Navbar({ active }) {
   return (
     <header className={`navbar ${scrolled ? 'is-scrolled' : ''} ${open ? 'is-open' : ''}`}>
       <div className="container navbar-inner">
-        <a href="#home" className="brand" onClick={close} aria-label={`${profile.name}, back to top`}>
+        <a
+          href="#home"
+          className="brand"
+          onClick={close}
+          aria-label={`${profile.name}, back to top`}
+        >
           <span className="brand-mark" aria-hidden="true">AM</span>
           <span className="brand-name">{profile.name}</span>
         </a>
@@ -52,7 +51,6 @@ export default function Navbar({ active }) {
               </li>
             ))}
           </ul>
-<<<<<<< HEAD
 
           <div className="nav-resume">
             <a
@@ -65,6 +63,7 @@ export default function Navbar({ active }) {
               <Eye size={16} aria-hidden="true" />
               <span>View</span>
             </a>
+
             <a
               href={RESUME_URL}
               download="Abhishek_Maurya_Resume.pdf"
@@ -75,15 +74,8 @@ export default function Navbar({ active }) {
               <span>Resume</span>
             </a>
           </div>
-=======
->>>>>>> c55cbd87437bfb3075658b97221a8780ee2d5a75
         </nav>
       </div>
     </header>
   )
-<<<<<<< HEAD
 }
-
-=======
-}
->>>>>>> c55cbd87437bfb3075658b97221a8780ee2d5a75
